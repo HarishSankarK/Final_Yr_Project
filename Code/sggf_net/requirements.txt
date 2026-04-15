@@ -1,0 +1,11 @@
+# Fusion-YOLOv11 / SGGF-Net - Dependencies
+# For GPU (Colab/CUDA): install PyTorch first:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.21.0
+Pillow>=9.0.0
+tqdm>=4.62.0
+matplotlib>=3.5.0
+opencv-python>=4.5.0
